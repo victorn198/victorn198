@@ -107,3 +107,38 @@ test.describe('JavaScript disabled',()=>{
     });
   }
 });
+
+for(const locale of ['pt','en']) {
+  test(`secondary projects retain live and source destinations in ${locale}`,async ({page})=>{
+    const {outside,failures}=await isolate(page, r=>r.fulfill({
+      contentType:'text/html',body:'<!doctype html><title>Controlled external demo</title>'
+    }));
+    const route=locale==='pt'?'./':'en/';
+    const targets=[
+      ['NextGen Analytics Platform','https://victorn198.github.io/nextgen-analytics-platform/','https://github.com/victorn198/nextgen-analytics-platform'],
+      ['Mercora Commerce Intelligence','https://ba9ba428-78e2-4e6e-ac79-8a6dfe44fc99.plotly.app/','https://github.com/victorn198/mercora-commerce-intelligence']
+    ];
+    for(const width of [320,1440]) {
+      await page.setViewportSize({width,height:844});
+      await page.goto(route);
+      for(const [name,live,source] of targets) {
+        const card=page.locator('article.linked-study').filter({hasText:name});
+        for(const url of [live,source]) {
+          const link=card.locator('a').filter({hasText:/./}).and(page.locator(`a[href="${url}"]`));
+          await expect(link).toBeVisible();
+          const b=await link.boundingBox();
+          expect(b.height).toBeGreaterThanOrEqual(44);
+          expect(b.x).toBeGreaterThanOrEqual(0); expect(b.x+b.width).toBeLessThanOrEqual(width+1);
+        }
+      }
+    }
+    expect(outside).toEqual([]); expect(failures).toEqual([]);
+    for(const [name,live] of targets) {
+      await page.goto(route);
+      const link=page.locator('article.linked-study').filter({hasText:name}).locator(`a[href="${live}"]`);
+      await link.focus(); await link.press('Enter');
+      await expect(page).toHaveURL(live);
+    }
+    expect(outside).toEqual(targets.map(t=>t[1]));
+  });
+}

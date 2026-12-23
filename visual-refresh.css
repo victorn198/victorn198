@@ -266,3 +266,10 @@ main:focus { outline: none; }
   .proof-card h3 { font-size: 10pt; margin: 1mm 0; }
   .proof-card p, .experience-points p { font-size: 8.5pt; line-height: 1.35; margin: 1mm 0; }
 }
+
+/* A published demo and its repository are distinct destinations. */
+.linked-study{grid-template-columns:auto minmax(0,1fr);align-content:center;row-gap:.35rem}
+.study-info{min-width:0}
+.study-links{grid-column:2;display:flex;flex-wrap:wrap;gap:0 1rem}
+.study-links a{display:inline-flex;align-items:center;min-height:44px;font-size:.78rem;font-weight:650;text-decoration:underline;text-underline-offset:.23em}
+.study-links a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
