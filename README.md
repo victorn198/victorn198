@@ -28,12 +28,16 @@ O caso LuminaFlow usa fonte sintética; o cálculo está documentado, mas a exec
 
 **NextGen Analytics Platform**: [tour técnico](https://victorn198.github.io/nextgen-analytics-platform/) e [código PostgreSQL, dbt e FastAPI](https://github.com/victorn198/nextgen-analytics-platform), com modelagem, métricas semânticas e testes.
 
-### Arquivo de estudos anteriores
+<details>
+<summary>Arquivo de estudos anteriores</summary>
+
 [Arquivo de demonstrações](https://victorn198.github.io/victorn198/#laboratorio) — Metric Lab, PortSignal (cenário fictício) e Clearline Semantic Lab (laboratório). MarginOps: validação da revisão nativa em Hex ainda pendente.
 
 | Pergunta | O que dá para conferir | Onde abrir |
 |---|---|---|
 | O aumento de volume compensa um desconto? | **MarginOps:** cenário de margem em Hex com 2.349.091 linhas de venda da Contoso, uma empresa fictícia. | [Aplicativo Hex em português](https://app.hex.tech/019fb7c2-0139-75db-a781-a6d19adf4a2e/app/034qivrUc5i5OGHBvR7b6o/latest) · [Conferência dos dados](https://github.com/victorn198/marginops-hex/blob/main/outputs/verification/source-checks.json) |
+
+</details>
 
 Uso IA para apoiar a implementação e os testes. Confiro as fontes e as definições dos indicadores antes de apresentar os resultados.
 
@@ -63,12 +67,16 @@ LuminaFlow uses a synthetic source; its calculation is documented, but running t
 
 **NextGen Analytics Platform**: [technical tour](https://victorn198.github.io/nextgen-analytics-platform/) and [PostgreSQL, dbt and FastAPI code](https://github.com/victorn198/nextgen-analytics-platform), including modeling, semantic metrics and tests.
 
-### Archive of earlier studies
+<details>
+<summary>Archive of earlier studies</summary>
+
 [Demo archive](https://victorn198.github.io/victorn198/en/#lab) — Metric Lab, PortSignal (fictional scenario) and Clearline Semantic Lab (lab). MarginOps: validation of the revised native Hex app is still pending.
 
 | Question | What you can check | Where to look |
 |---|---|---|
 | Can higher volume offset a discount? | **MarginOps:** a Hex margin scenario using 2,349,091 sales lines from Contoso, a fictional company. | [Hex app in Portuguese](https://app.hex.tech/019fb7c2-0139-75db-a781-a6d19adf4a2e/app/034qivrUc5i5OGHBvR7b6o/latest) · [Source checks](https://github.com/victorn198/marginops-hex/blob/main/outputs/verification/source-checks.json) |
+
+</details>
 
 I use AI to help implement and test changes. I check source data and metric definitions before presenting results.
 

@@ -182,6 +182,8 @@ for (const loc of [
       const {outside,failures}=await isolate(page);
       for (let i=0; i<loc.anchors.length;i++) {
         const anchor = loc.anchors[i];
+        // Each resume link is an independent navigation, not a same-document hash change.
+        await page.goto('about:blank');
         const res=await page.goto(loc.profile+'#'+anchor);
         expect(res.status()).toBe(200);
         const card=page.locator('#'+anchor);
