@@ -2,6 +2,7 @@
   const panel = document.getElementById('demo-panel');
   if (!panel) return;
   const tablist = document.querySelector('.demo-tabs');
+  const archive = panel.closest('details');
   const tabs = [...tablist.querySelectorAll('a[data-product]')];
   const open = document.getElementById('open-dashboard');
   const load = document.getElementById('load-dashboard');
@@ -74,14 +75,18 @@
     if (langLink) {
       const alternate = new URL(langLink.href);
       if (alternate.origin === location.origin) {
-        alternate.searchParams.set('demo', tab.dataset.product);
+        if (current.searchParams.has('demo')) alternate.searchParams.set('demo', tab.dataset.product);
+        else alternate.searchParams.delete('demo');
         langLink.href = alternate.href;
       }
     }
   }
   function restore() {
-    const slug = new URL(location.href).searchParams.get('demo');
-    setSelection(available.find(tab => tab.dataset.product === slug) || available[0]);
+    const url = new URL(location.href);
+    const slug = url.searchParams.get('demo');
+    const requested = available.find(tab => tab.dataset.product === slug);
+    if (archive && (requested || url.hash === '#' + archive.id)) archive.open = true;
+    setSelection(requested || available[0]);
   }
   tablist.setAttribute('role', 'tablist');
   panel.setAttribute('role', 'tabpanel');
@@ -132,6 +137,8 @@
     next.src = url.href;
     mount.replaceChildren(next);
   });
+  archive?.addEventListener('toggle', () => { if (!archive.open) reset(); });
   window.addEventListener('popstate', restore);
+  window.addEventListener('hashchange', restore);
   restore();
 })();

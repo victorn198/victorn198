@@ -24,7 +24,7 @@ try{
           transferredLocalBytes:nav.transferSize+list.filter(r=>new URL(r.name).origin===location.origin).reduce((n,r)=>n+r.transferSize,0)};
       });
       const atLoad=[...new Set(outside)];
-      const panel=page.locator('#demo-panel');
+      const panel=page.locator('#laboratorio summary');
       await panel.scrollIntoViewIfNeeded();
       // Allow native lazy-loading/IntersectionObserver to schedule without clicking a control.
       await page.waitForTimeout(350);
@@ -37,7 +37,7 @@ try{
     } finally {await context.close();}
   }
   const summary=key=>{const x=rounds.map(r=>r[key]).sort((a,b)=>a-b);return {min:x[0],median:x[3],max:x[6]};};
-  console.log(JSON.stringify({browser:browser.version(),case:'PT Home → scroll lab without opening an external project → recruiter summary and professional contact',
+  console.log(JSON.stringify({browser:browser.version(),case:'PT Home → scroll archive disclosure without opening an external project → recruiter summary and professional contact',
     viewport:'390x844',rounds:7,network:'uncached local HTTP; other origins aborted, not a field performance or external-demo benchmark',
     domContentLoadedMs:summary('domContentLoadedMs'),transferredLocalBytesAtLoad:summary('transferredLocalBytes'),
     thirdPartyHostsAtLoad:[...new Set(rounds.flatMap(r=>r.thirdPartyHostsAtLoad))].sort(),

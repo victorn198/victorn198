@@ -273,3 +273,45 @@ main:focus { outline: none; }
 .study-links{grid-column:2;display:flex;flex-wrap:wrap;gap:0 1rem}
 .study-links a{display:inline-flex;align-items:center;min-height:44px;font-size:.78rem;font-weight:650;text-decoration:underline;text-underline-offset:.23em}
 .study-links a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+
+
+/* Recruiting curation: text-first source results, not dashboard screenshots. */
+.hero-meta { flex-wrap: wrap; }
+.hero .track-nav { margin-top: 12px; }
+.track-nav a { min-height: 44px; }
+.case-figure { padding: 24px 26px; border: 1px solid var(--line); border-radius: 10px; background: #edf1e6; color: var(--ink); }
+.project-card .case-figure { margin: 18px 26px 28px; min-height: 176px; }
+.case-figure > strong { display: block; font-size: clamp(1rem,1.8vw,1.3rem); line-height:1.35; margin-bottom: 16px; }
+.case-figures { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.case-figures div { min-width: 0; border-top: 1px solid #b1b9aa; padding-top: 12px; }
+.case-figures b { display:block; font-size:clamp(1.1rem,2.5vw,1.75rem); line-height: 1.2; overflow-wrap:anywhere; }
+.case-figures small { display:block; margin-top:6px; font-size:.72rem; line-height:1.5; color:var(--muted); }
+.merc-card .case-figure { background: #eef0eb; }
+.project-card .case-status, .proof-card .case-status { font-size:.78rem; border-left: 2px solid #819b25; padding-left: 10px; }
+.project-card .case-evidence, .proof-card a { min-height: 44px; display:flex; align-items:center; padding-block: 8px; overflow-wrap:anywhere; }
+.proof-card a.proof-primary { margin-top:auto; border-top:1px solid var(--line); }
+.proof-card .proof-figure { margin: 18px 0 24px; min-height: 164px; padding: 16px; }
+.proof-card[id] { scroll-margin-top: 105px; }
+.proof-card:target { outline: 2px solid #82992e; outline-offset: 4px; }
+.quick-list strong { overflow-wrap:anywhere; }
+.career-foot { margin-top: 18px; color:var(--muted); font-size:.84rem; line-height:1.65; }
+.portfolio-archive { margin-top: 38px; border:1px solid var(--line); border-radius:8px; padding:0 18px; }
+.portfolio-archive summary { cursor:pointer; font-weight:650; line-height:1.55; min-height:44px; padding:14px 0; }
+.portfolio-archive .demo-wrap { margin-top:0; margin-bottom:20px; }
+.archive-note { margin-top:24px; font-size:.85rem; }
+@media(max-width:650px) {
+  .case-figure { padding:14px; }
+  .project-card .case-figure { margin:16px 18px 24px; min-height:auto; }
+  .case-figures { grid-template-columns: 1fr; gap:8px; }
+  .case-figures div { display:grid; grid-template-columns:1fr 1fr; gap:8px; align-items:center; padding-top:8px; }
+  .case-figures small { margin:0; }
+  .proof-card[id] { scroll-margin-top: 145px; }
+  .portfolio-archive { padding:0 10px; }
+}
+@media print {
+  .recruiter-page .track-nav, .recruiter-page .archive-note, .recruiter-page .proof-figure { display:none; }
+  .recruiter-page .career-foot { font-size:8pt; margin-top:2mm; }
+  .recruiter-page .career-foot p { margin:1mm 0; }
+  .recruiter-page .proof-card a { min-height:0; display:block; padding:0; font-size:8pt; }
+  .recruiter-page .proof-card .case-status { font-size:7.5pt; padding-left:0; border:0; }
+}
