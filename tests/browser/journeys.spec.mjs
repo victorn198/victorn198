@@ -191,6 +191,10 @@ for (const loc of [
         await expect(card.locator('h3')).toContainText(['LuminaFlow','Mercora','AisleFlow','Clearline'][i]);
         const link=card.locator('a').first();
         await expect(link).toBeVisible();
+        if(i===1) {
+          await expect(link).toHaveAttribute('href', /\/docs\/finance\/README(?:\.en)?\.md$/);
+          await expect(card).toContainText(/1[.,]352/);
+        }
         expect(await link.evaluate(e=>e.getBoundingClientRect().height>=44)).toBe(true);
         expect(await page.locator('html').evaluate(e => e.scrollWidth<=innerWidth+1)).toBe(true);
       }
