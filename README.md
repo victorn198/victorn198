@@ -6,7 +6,7 @@ Analista de Dados e BI · Data & BI Analyst
 
 ## Português
 
-Sou formado em Ciências Contábeis. Na Trinity BI (nov/2023 – ago/2024), atuei como Analista de BI Júnior: construí e mantive painéis financeiros e operacionais no Power BI; usei SQL, Power Query e DAX para transformar dados, investigar divergências e documentar métricas, com suporte em inglês a clientes internacionais. Também atuei em atendimento e operações remotas na Wicko e estagiei em contabilidade na Izar. Português nativo e inglês avançado. Disponível para trabalho presencial ou híbrido em Santos e São Vicente/SP e remoto no Brasil.
+Sou formado em Ciências Contábeis. Na Trinity BI (dez/2023 – ago/2024), atuei como Analista de BI Júnior: construí e mantive painéis financeiros e operacionais no Power BI; usei SQL, Power Query e DAX para transformar dados, investigar divergências e documentar métricas, com suporte em inglês a clientes internacionais. Também atuei em atendimento e operações remotas na Wicko e estagiei em contabilidade na Izar. Português nativo e inglês avançado. Disponível para trabalho presencial ou híbrido em Santos e São Vicente/SP e remoto no Brasil.
 
 [Perfil para recrutadores](https://victorn198.github.io/victorn198/recrutador/) · [Power BI](https://victorn198.github.io/victorn198/recrutador/#bi) · [Financeiro e contábil](https://victorn198.github.io/victorn198/recrutador/#financeiro) · [Operações e estoque](https://victorn198.github.io/victorn198/recrutador/#operacoes) · [Atendimento e CX](https://victorn198.github.io/victorn198/recrutador/#cx)
 
@@ -45,7 +45,7 @@ Uso IA para apoiar a implementação e os testes. Confiro as fontes e as defini�
 
 ## English
 
-I have an Accounting degree. At Trinity BI (Nov 2023 – Aug 2024), I worked as a Junior BI Analyst: built and maintained operational and financial Power BI reports, used SQL, Power Query and DAX to transform data, investigate discrepancies and document metrics, and supported international clients in English. I also worked in remote customer support and operations at Wicko and completed an accounting internship at Izar. Native Portuguese and advanced English. Available for on-site or hybrid work in Santos and São Vicente, Brazil, and remote work in Brazil.
+I have an Accounting degree. At Trinity BI (Dec 2023 – Aug 2024), I worked as a Junior BI Analyst: built and maintained operational and financial Power BI reports, used SQL, Power Query and DAX to transform data, investigate discrepancies and document metrics, and supported international clients in English. I also worked in remote customer support and operations at Wicko and completed an accounting internship at Izar. Native Portuguese and advanced English. Available for on-site or hybrid work in Santos and São Vicente, Brazil, and remote work in Brazil.
 
 [Recruiter profile](https://victorn198.github.io/victorn198/en/recruiter/) · [Power BI](https://victorn198.github.io/victorn198/en/recruiter/#bi) · [Finance and accounting](https://victorn198.github.io/victorn198/en/recruiter/#finance) · [Operations and inventory](https://victorn198.github.io/victorn198/en/recruiter/#operations) · [Service and CX](https://victorn198.github.io/victorn198/en/recruiter/#cx)
 
